@@ -1,0 +1,33 @@
+{
+  "name": "canvas-game-engine",
+  "version": "0.1.0",
+  "description": "Vanilla ES2022 + Canvas 2D game engine, extracted from sub-invaders. Zero npm dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/henrik-me/canvas-game-engine.git"
+  },
+  "exports": {
+    "./loop.mjs": "./src/loop.mjs",
+    "./entity.mjs": "./src/entity.mjs",
+    "./collision.mjs": "./src/collision.mjs",
+    "./input.mjs": "./src/input.mjs",
+    "./renderer.mjs": "./src/renderer.mjs",
+    "./sprite.mjs": "./src/sprite.mjs",
+    "./audio.mjs": "./src/audio.mjs",
+    "./scene.mjs": "./src/scene.mjs",
+    "./seed.mjs": "./src/seed.mjs"
+  },
+  "files": [
+    "src/",
+    "tests/expected-exports.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint": "node scripts/check-engine-isolation.mjs --dir src"
+  }
+}
