@@ -1,0 +1,11 @@
+{
+  "audio.mjs": ["createAudioPool"],
+  "collision.mjs": ["aabbOverlap", "groupCollisions"],
+  "entity.mjs": ["Entity"],
+  "input.mjs": ["createInput"],
+  "loop.mjs": ["createLoop"],
+  "renderer.mjs": ["createRenderer"],
+  "scene.mjs": ["createSceneStack"],
+  "seed.mjs": ["createRng"],
+  "sprite.mjs": ["createAnimation", "createFrame", "loadSpriteSheet"]
+}

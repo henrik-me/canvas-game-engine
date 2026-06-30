@@ -1,0 +1,67 @@
+{
+  "$schema": "https://github.com/henrik-me/agent-harness/schemas/harness.config.schema.json",
+  "version": "v0.8.0",
+  "project": {
+    "name": "canvas-game-engine",
+    "agent_suffix": "cge",
+    "repo": "henrik-me/canvas-game-engine"
+  },
+  "composed": {
+    "files": [
+      "CONVENTIONS.md",
+      "OPERATIONS.md",
+      "REVIEWS.md"
+    ],
+    "overrides": {
+      "CONVENTIONS.md": {
+        "local_blocks": [
+          "conventions.project"
+        ]
+      },
+      "OPERATIONS.md": {
+        "local_blocks": [
+          "operations.project-deploy"
+        ]
+      },
+      "REVIEWS.md": {
+        "local_blocks": [
+          "reviews.project-gates"
+        ]
+      }
+    }
+  },
+  "templating": {
+    "project_name": "canvas-game-engine",
+    "agent_suffix": "cge",
+    "agent_suffix_upper": "CGE",
+    "repo_owner": "henrik-me",
+    "default_codeowner": "henrik-me",
+    "lib_codeowner": "henrik-me",
+    "repo_short": "canvas-game-engine"
+  },
+  "reviews": {
+    "enforce_gates": false,
+    "require_copilot_review": false,
+    "copilot_reviewer_slug": "copilot-pull-request-reviewer[bot]",
+    "high_risk_clickstops": []
+  },
+  "review_gates": {
+    "enabled": false,
+    "_opt_out_reason": "canvas-game-engine is a lean library consumer; CI is node --test + engine-isolation lint only (CS13 deliverable 10). Rubber-duck pre-merge review still applies per REVIEWS.md doctrine; full PR-evidence/copilot CI machinery is out of scope for v0.1.0."
+  },
+  "managed": {
+    "files": [
+      ".github/workflows/workboard-auto-approve.yml",
+      ".github/workflows/harness-pr-check.yml"
+    ]
+  },
+  "pr_check": {
+    "enabled": true
+  },
+  "constraints": {
+    "tier": "public",
+    "detected_at": "2026-06-30T04:11:35.675Z",
+    "owner": "henrik-me",
+    "repo": "canvas-game-engine"
+  }
+}

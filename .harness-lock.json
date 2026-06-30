@@ -1,0 +1,84 @@
+{
+  "harness_ref": "v0.8.0",
+  "resolved_sha": "2352d38b3ea7dff3147bc0c70c29cb0d5c4815b2",
+  "config_schema_version": "https://github.com/henrik-me/agent-harness/schemas/harness.config.schema.json",
+  "synced_at": "2026-06-30T04:13:50.365Z",
+  "files": [
+    {
+      "target": ".github/workflows/workboard-auto-approve.yml",
+      "source_template": "template/managed/.github/workflows/workboard-auto-approve.yml",
+      "class": "managed",
+      "rendered_hash": "120485c706a3671cdcd733d98087db14156549d4469c0e67c5fa9958461ef9a3",
+      "action": "skipped"
+    },
+    {
+      "target": ".github/workflows/harness-pr-check.yml",
+      "source_template": "template/managed/.github/workflows/harness-pr-check.yml",
+      "class": "managed",
+      "rendered_hash": "8abca6674a91c09a830e43024da43dadfe60add62e343fb4e4f5589431bddc89",
+      "action": "skipped"
+    },
+    {
+      "target": "CONVENTIONS.md",
+      "source_template": "template/composed/CONVENTIONS.md",
+      "class": "composed",
+      "rendered_hash": "02b36709cf97e0a79f0afbf660eaeea8e219d238c2fe9330ed831f0ecc97b503",
+      "action": "skipped",
+      "blocks": [
+        {
+          "id": "conventions.project",
+          "source_line_range": {
+            "start": 160,
+            "end": 163
+          },
+          "body_hash": "6b83cfcb83b017bc39299353cebea5097efeb5f6d442690ad7a03ccdc1a0a534",
+          "template_marker_hash": "d6d8dcea1d31794b2b9a755a199b5c0b76cc2c34e513164718e917c4945f1b92",
+          "provenance": "seeded-empty"
+        }
+      ],
+      "template_prose_hash": "a71d81cf7c8a72261e9fafd0f1ee380373d06c4e50b831694ebaf2c770b363c9"
+    },
+    {
+      "target": "OPERATIONS.md",
+      "source_template": "template/composed/OPERATIONS.md",
+      "class": "composed",
+      "rendered_hash": "9b7910996e760d7c9c5a5a81b16454f787cf624dd33b44810678cc1dbb4facbb",
+      "action": "updated",
+      "blocks": [
+        {
+          "id": "operations.project-deploy",
+          "source_line_range": {
+            "start": 2224,
+            "end": 2226
+          },
+          "body_hash": "35a13a15deb994c17bb4db02b4b9870c0de1f5192f68f996c3835465549f4093",
+          "template_marker_hash": "c538812699662e1747082864f419826b433df6e5164cdd28e870df72fcc559e5",
+          "provenance": "seeded-empty"
+        }
+      ],
+      "template_prose_hash": "ee7082c7374f548d0327bfc47d5f2d19a634f54b9ebf77825f16340870fe5cf9"
+    },
+    {
+      "target": "REVIEWS.md",
+      "source_template": "template/composed/REVIEWS.md",
+      "class": "composed",
+      "rendered_hash": "340219bb9006047009c8e07149bbfa51328cb830392cf42f6da857e65cacf3f0",
+      "action": "skipped",
+      "blocks": [
+        {
+          "id": "reviews.project-gates",
+          "source_line_range": {
+            "start": 611,
+            "end": 628
+          },
+          "body_hash": "e568d66dbdd339b8ff7aa737d65b44bf7ad0d30ebc7fa28975f87c5b69a303cc",
+          "template_marker_hash": "5e1b41d3287a93df32706fff5619c8aa4fd7cfacd0f601fd1d23489010a4319e",
+          "provenance": "seeded-empty"
+        }
+      ],
+      "template_prose_hash": "b1d31f63ca7338a3c164667d4a60686c03e2c0c305159f480413ef4e7db09eff"
+    }
+  ],
+  "scaffolds": [],
+  "excluded": []
+}
